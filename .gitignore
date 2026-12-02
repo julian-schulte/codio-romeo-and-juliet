@@ -14,6 +14,7 @@ ENV/
 .vscode/
 .DS_Store
 Thumbs.db
+settings
 
 # Secrets & Keys
 .env
