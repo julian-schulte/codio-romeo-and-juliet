@@ -16,12 +16,12 @@ A Python script that analyzes the full text of William Shakespeare's *Romeo and 
 
 ## Usage
 
-Run the script in your terminal:
+#### Run the script in your terminal:
 
-```bash
+```
 python3 frequency.py
 ```
-### Example Output:
+#### Example Output:
 ```
 Top 50 most frequent words:
 the: 611
