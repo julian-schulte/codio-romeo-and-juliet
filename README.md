@@ -2,6 +2,8 @@
 
 A Python script that analyzes the full text of William Shakespeare's *Romeo and Juliet* and prints the top 50 most frequent words in descending order.
 
+This was part of my Learning Journey @MSIT (Term 2)
+
 ## Features
 
 - Splits the *PLAY* text into individual words.
